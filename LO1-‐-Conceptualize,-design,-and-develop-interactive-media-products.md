@@ -8,3 +8,6 @@ _You create engaging concepts and translate them into interactive validated medi
 
 ## Client project
 T.B.D
+
+## Personal project
+T.B.D
