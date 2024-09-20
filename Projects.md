@@ -11,6 +11,8 @@ For this poster I've imagined a story based on the 'what if' question in which I
 Currently, tabloid newspapers such as The Sun and the Daily Mail already feature many outrageous articles but in a future where 3D printed food is commonplace, I imagine that regulators will be having a hard time with keeping up with new developments. Which could mean that many scandals could arise, The Daily Future being the first to report on them, of course. 
 [IMAGES HERE]
 I enjoy taking a more cynical approach to thinking about our future. Much of the feedback I've received from others were that they enjoy the approach I've taken in showing the 'darker side' of a utopian concept. 
+# Calimero
+
 # Branding our studio
 ### Introduction
 Together with my team, we've come up with the branding for our studio. I've designed much of the final logo and many iterations before it. Together we came up with the name 'xmuse' which is based on the 9 muses in Greek mythology. The 'x' symbolises the fictional tenth muse of digital art and technology. The name also plays with the concept of the tenth muse being an alien (based on the X-files) and my final logo plays with a sci-fi math aspect.
@@ -20,4 +22,6 @@ More on the iterations in LO3.
 
 
 # Client project
+T.B.D
 # Personal project
+T.B.D
