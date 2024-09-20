@@ -12,11 +12,16 @@ Currently, tabloid newspapers such as The Sun and the Daily Mail already feature
 [IMAGES HERE]
 I enjoy taking a more cynical approach to thinking about our future. Much of the feedback I've received from others were that they enjoy the approach I've taken in showing the 'darker side' of a utopian concept. 
 # Calimero
-
+[Click here to see it in action](https://codepen.io/Bloxmine/pen/vYqbpBv?editors=1000)
+Our first development challenge we got from Amer was to see what our level was in terms of web development.
+The challenge was to create a character using HTML and CSS. I decided to create Calimero but also to add an extra touch of making him animated. 
+![Calimero](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/challenges/calimero/calimero.png)
+![Calimero Feedpulse](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/challenges/calimero/feedpulse.png)
 # Branding our studio
 ### Introduction
 Together with my team, we've come up with the branding for our studio. I've designed much of the final logo and many iterations before it. Together we came up with the name 'xmuse' which is based on the 9 muses in Greek mythology. The 'x' symbolises the fictional tenth muse of digital art and technology. The name also plays with the concept of the tenth muse being an alien (based on the X-files) and my final logo plays with a sci-fi math aspect.
 [FINAL LOGO HERE]
+![xmuse](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/branding/logoiterations/xmsuee.png)
 More on the iterations in LO3. 
 [THIS COULD BE MOVED TO LO3?]
 
