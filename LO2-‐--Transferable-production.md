@@ -1,4 +1,7 @@
-# LO2 - Transferable production
+![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/headers/headerLO2.jpg)
+
+***
+
 _You document and comment your code using version control in a personal and team context and communicate technical recommendations._
 ## About my code
 ### Keeping a Git repo
