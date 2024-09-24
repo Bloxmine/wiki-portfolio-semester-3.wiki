@@ -1,4 +1,7 @@
-# LO4 - Professional standards
+![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/headers/headerLO3.jpg)
+
+***
+
 _Both individually and in teams, you apply a relevant methodological approach used in the professional field to formulate project goals, involve stakeholders, conduct applied research, provide advice, make decisions, and deliver reports. In doing so, you keep in view the relevant ethical, intercultural, and sustainable aspects._
 
 ## First week challenge
