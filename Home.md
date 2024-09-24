@@ -17,11 +17,11 @@ The portfolio is structured as follows:
 I would like to have this turned into a website later on during the semester, if I have time. At this moment there ..
 
 ## **Contents:**
-* Interactive media products
-* Transferable production
-* Creative iterations
-* Professional standards
-* Personal leadership
+* [Interactive media products](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO1-%E2%80%90-Conceptualize,-design,-and-develop-interactive-media-products)
+* [Transferable production](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO2-%E2%80%90--Transferable-production)
+* [Creative iterations](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO3-%E2%80%90-Creative-iterations)
+* [Professional standards](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO4-%E2%80%90-Professional-standards)
+* [Personal leadership](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO5-%E2%80%90-Personal-leadership)
 
 ## **About me**
 
