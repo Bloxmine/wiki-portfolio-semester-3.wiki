@@ -1,4 +1,7 @@
 ![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/headers/headerLO3.jpg)
+
+***
+
 _You present the successive iterations of your creative process, and the connections between them, of your methodically substantiated, iterative design and development process._
 ## First week challenge
 
