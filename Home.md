@@ -16,6 +16,13 @@ The portfolio is structured as follows:
 ### Plans with the future of this porfolio
 I would like to have this turned into a website later on during the semester, if I have time. At this moment there ..
 
+## **Contents:**
+* Interactive media products
+* Transferable production
+* Creative iterations
+* Professional standards
+* Personal leadership
+
 ## **About me**
 
 Hein Dijstelbloem, born in the city of Helmond in 2001, grew up in Brouwhuis near Deurne. From a young age I've had a passion for both graphic design and computers. Having previously attended the Fontys School of Arts in Tilburg in 2019 but having dropped out because the study didn't feel 'realistic' enough, I've since had a part time and later on a full time job. And last year I felt like it was time for me to return to school and study something that was recommended to me by many people over the years.
