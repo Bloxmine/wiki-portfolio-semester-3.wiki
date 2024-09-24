@@ -1,3 +1,7 @@
+![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/headers/projects.jpg)
+
+***
+
 # First week challenge
 ### Introduction
 In the first week I've worked with my new team on imagining a 3D food printer for the year 2050.
