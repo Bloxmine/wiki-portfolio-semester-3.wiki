@@ -15,6 +15,8 @@ For this logo I've taken inspiration from alien movies from the 50s at the heigh
 However, this was seen as being to dark so I added in more colour. I still wanted to go sleek but Y2K inspired, as that was one of the eras our branding was going for.
 ![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/branding/logoiterations/xmuseoutta.jpg)
 Going for more of a 
+![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/branding/logoiterations/xmusegradient.png)
+![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/branding/logoiterations/xmsuee.png)
 ## Client project
 T.B.D
 
