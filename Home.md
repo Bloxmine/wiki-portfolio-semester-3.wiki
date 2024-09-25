@@ -2,6 +2,9 @@
 
 ***
 
+**Contradictory information declares that either this portfolio should only be posted on FHICT's Gitlab instance or that I shouldn't host it on there. (See 'Further clarification on learning outcomes' and 'Guidelines portfolio' on Canvas! If it is the case that this should be hosted on Gitlab instead of Github, please do tell me!** 
+***
+
 ## Welcome to the wiki-portfolio-semester-3 wiki!
 
 On this wiki you'll find the projects I've worked on during the third semester of my study at Fontys ICT in the field of Media design.
