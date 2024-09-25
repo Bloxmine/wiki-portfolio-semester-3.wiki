@@ -5,7 +5,7 @@
 ## Welcome to the wiki-portfolio-semester-3 wiki!
 
 On this wiki you'll find the projects I've worked on during the third semester of my study at Fontys ICT in the field of Media design.
-Recommended is that you first [check out the 'Projects' page](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/Projects) as a starting point
+Recommended is that you first [check out the 'Projects' page](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/Projects) as a starting point. The reading guide can be found below but is also available as a PDF.
 
 ## **Structure**
 
@@ -29,6 +29,6 @@ Hein Dijstelbloem, born in the city of Helmond in 2001, grew up in Brouwhuis nea
 
 My hobbies with computers are no secret. I enjoy working with microcontrollers such as Arduinos, tinkering with 3D printers, modding systems and writing custom code for all kinds of projects. At the same time I've had over 12 years of experience with creative software such as Photoshop and the Affinity suite. Occasionally having dabbled in professional projects but mostly for fun.
 
-As for other hobbies, I enjoy hiking, music (collecting records and equipment), Geocaching, local history, reading and learning about all kinds of things.
+As for other hobbies, I enjoy hiking, cycling, music (collecting records and equipment), Geocaching, local history, reading and learning about all kinds of things.
 
 In this semester I hope to learn more about the specialisation I want to pursue and I hope I'll be able to combine my love for practical things with design.
