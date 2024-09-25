@@ -13,5 +13,6 @@ I always add comments to parts of my code that are not self explanatory. I do no
 ## Git in groups, used in projects:
 T.B.D as of 20-09-24
 
-### Animated challenge, Calimero
+### Animated challenge, Calimero (FE) [[Project page]](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/Projects#Calimero)
+
 [Click here to see it in action](https://codepen.io/Bloxmine/pen/vYqbpBv?editors=1000)
