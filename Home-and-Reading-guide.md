@@ -13,10 +13,10 @@ Recommended is that you first [check out the 'Projects' page](https://github.com
 ## **Structure**
 
 The portfolio is structured as follows:
-* Each learning outcome has a separate starting page on which you can see 
+* Each learning outcome has a separate starting page on which you can see on the right.
 * By utilising hyperlinks, pages are linked to each other without having to return back to the main homepage. This means that for example when visiting one project on LO1, you can quickly see what parts are relevant for other learning outcomes.
 * At the same time there are also separate pages for projects as a whole. Within those pages you may see hyperlinks referring to learning outcome pages which may explain certain aspects in more detail. 
-### Plans with the future of this porfolio
+### Plans with the future of this portfolio
 I would like to have this turned into a website later on during the semester, if I have time.
 ## **Contents:**
 * [Interactive media products](https://github.com/Bloxmine/wiki-portfolio-semester-3/wiki/LO1-%E2%80%90-Conceptualize,-design,-and-develop-interactive-media-products)
