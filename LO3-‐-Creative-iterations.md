@@ -8,6 +8,7 @@ _You present the successive iterations of your creative process, and the connect
 ## Programming challenge - Calimero
 
 ## Branding our studio
+Our studio is going for an 'out-of-this-world' experience, the name connecting space with the fictional tenth Greek muse. So I've decided to go for a suitably sci-fi design.
 I've made numerous designs of logos and iterated on them based on feedback I've received from both my fellow team members as well as from teachers.
 [ADD images from before we changed to the alien design]
 ![](https://github.com/Bloxmine/wiki-portfolio-semester-3/blob/main/images/branding/logoiterations/newmuse.jpg)
