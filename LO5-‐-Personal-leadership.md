@@ -20,3 +20,6 @@ T.B.D
 
 ## Personal project
 T.B.D
+
+## Lectures
+I go to all the lectures
